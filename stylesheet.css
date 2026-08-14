@@ -1,0 +1,32 @@
+
+        h1{
+            color: red;
+            font-size: 100px;
+        }
+        #heading2{
+            color: blue;
+            font-size: 80px;
+        }
+        .heading3{
+            color: green;
+            font-size: 60px;
+        }
+        #container{
+            border: 10px solid green;
+            width:200px;
+            padding:30px;
+            margin-top:50px;
+            margin-left:200px; 
+            background-image:url("background.jpg"); 
+            box-shadow: 10px 10px 50px red;
+            border-radius: 10px;
+
+        }
+        
+        
+        body{
+            background-color: lightblue;
+            color:red;
+            font-weight:bold;
+        }
+    
